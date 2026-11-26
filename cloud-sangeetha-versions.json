@@ -1,9 +1,9 @@
 {
-  "HYWIT_CORE_IMAGE": "hywit/cloud:hywit-core-1.0.16",
-  "NOTEBOOK_KERNEL_IMAGE": "hywit/cloud:agent-ide-notebook-1.0.16",
-  "NB_HARNESS_IMAGE": "hywit/cloud:agent-ide-notebook-1.0.16",
-  "HYWIT_UI_IMAGE": "hywit/cloud:hywit-ui-1.1.4",
-  "BASE_MCP_SERVER_IMAGE": "hywit/cloud:base-mcp-server-1.0.12",
+  "HYWIT_CORE_IMAGE": "hywit/cloud:hywit-core-1.0.17",
+  "NOTEBOOK_KERNEL_IMAGE": "hywit/cloud:agent-ide-notebook-1.0.17",
+  "NB_HARNESS_IMAGE": "hywit/cloud:agent-ide-notebook-1.0.17",
+  "HYWIT_UI_IMAGE": "hywit/cloud:hywit-ui-1.1.5",
+  "BASE_MCP_SERVER_IMAGE": "hywit/cloud:base-mcp-server-1.0.13",
   "HTTP_ENDPOINTS_SERVER_IMAGE": "hywit/cloud:http-endpoints-server-1.0.8",
   "AGENT_DB_SECRETS_IMAGE": "hywit/cloud:agent-db-secrets-1.0.2"
 }
